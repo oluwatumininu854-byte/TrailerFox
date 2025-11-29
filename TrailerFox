@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Trailer Creations - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🎬 Book Trailer Co.</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Packages</a></li>
+                <li><a href="order.html">Order Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h2>Turn Pages Into Pictures</h2>
+            <p>Professional book trailers designed to capture attention and drive sales. See our portfolio and start your project today!</p>
+            <a href="services.html" class="button-primary">View Packages</a>
+        </section>
+
+        <section id="featured-work">
+            <h2>Featured Trailers</h2>
+            <div class="video-placeholder">
+                <p>Embed your best trailers here (e.g., YouTube or Vimeo links).</p>
+                
+            </div>
+            <a href="services.html" class="button-secondary">Start Your Trailer</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Book Trailer Co. | <a href="contact.html">Get in Touch</a></p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Trailer Packages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🎬 Book Trailer Co.</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="active"><a href="services.html">Packages</a></li>
+                <li><a href="order.html">Order Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="packages">
+            <h2>Choose Your Cinematic Journey</h2>
+            
+            <div class="package-card">
+                <h3>Standard Trailer - $299</h3>
+                <ul>
+                    <li>30 seconds run time</li>
+                    <li>Standard stock footage and music</li>
+                    <li>Title/Author text display</li>
+                    <li>One revision round</li>
+                </ul>
+                <a href="order.html?package=standard" class="button-secondary">Order Standard</a>
+            </div>
+
+            <div class="package-card featured">
+                <h3>Premium Trailer - $499</h3>
+                <ul>
+                    <li>60 seconds run time</li>
+                    <li>Custom-sourced high-quality footage and soundtrack</li>
+                    <li>Professional **Voiceover included**</li>
+                    <li>Two revision rounds</li>
+                    <li>**Dedicated Project Manager**</li>
+                </ul>
+                <a href="order.html?package=premium" class="button-primary">Order Premium</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Book Trailer Co. | <a href="contact.html">Get in Touch</a></p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Your Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🎬 Book Trailer Co.</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Packages</a></li>
+                <li class="active"><a href="order.html">Order Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="order-form-container">
+            <h2>Order Details</h2>
+            <form id="trailerOrderForm">
+                <label for="bookTitle">Book Title:</label>
+                <input type="text" id="bookTitle" name="bookTitle" required>
+
+                <label for="package">Select Package:</label>
+                <select id="package" name="package" required>
+                    <option value="">-- Choose a Package --</option>
+                    <option value="standard">Standard Trailer ($299)</option>
+                    <option value="premium">Premium Trailer ($499)</option>
+                </select>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <button type="submit" class="button-primary">Proceed to Secure Payment</button>
+            </form>
+        </section>
+
+        <section id="payment-gateway" style="display:none;">
+            <h2>Secure Payment Processing</h2>
+            <p id="payment-amount"></p>
+            <p>Please wait while we prepare your secure checkout. This process requires a back-end server integration (e.g., Stripe).</p>
+            <button id="mockPaymentButton" class="button-secondary">Mock Payment Complete (Demo Only)</button>
+            <p id="payment-message" style="margin-top: 15px; font-weight: bold;"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Book Trailer Co. | <a href="contact.html">Get in Touch</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🎬 Book Trailer Co.</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Packages</a></li>
+                <li><a href="order.html">Order Now</a></li>
+                <li class="active"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contact-info">
+            <h2>Have Questions?</h2>
+            <p>We're happy to discuss custom orders or answer any questions about the trailer process. Fill out the form below or reach out directly.</p>
+            
+            <form id="contactForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit" class="button-primary">Send Message</button>
+            </form>
+            
+            <p style="margin-top: 20px;">Email us directly at: **orders@booktrailerco.com**</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Book Trailer Co. | <a href="contact.html">Get in Touch</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+/* --- Global Reset and Typography --- */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    color: #333;
+}
+main {
+    padding: 20px 0;
+}
+section {
+    padding: 40px 20px;
+    margin: 20px auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    max-width: 900px;
+}
+h2 {
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+/* --- Header and Navigation --- */
+header {
+    background: #2c3e50; /* Dark Blue/Gray */
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+nav ul li {
+    margin-left: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.3s ease;
+}
+nav ul li a:hover, nav ul li.active a {
+    border-bottom: 2px solid #007bff;
+}
+
+/* --- Buttons --- */
+.button-primary {
+    background: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.3s ease;
+}
+.button-primary:hover {
+    background: #0056b3;
+}
+.button-secondary {
+    background: #28a745; /* Green */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.3s ease;
+}
+.button-secondary:hover {
+    background: #1e7e34;
+}
+
+/* --- Form Elements (Shared) --- */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+input[type="text"], input[type="email"], select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    font-size: 1em;
+}
+textarea {
+    resize: vertical;
+}
+/* Style the submit button within forms */
+#trailerOrderForm button[type="submit"], #contactForm button[type="submit"] {
+    margin-top: 20px;
+    width: 100%;
+}
+
+
+/* --- Specific Sections --- */
+
+/* Hero Section */
+#hero {
+    text-align: center;
+    background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('path/to/cinematic-background.jpg'); /* Replace with a subtle image */
+    background-size: cover;
+    padding: 80px 20px;
+    border-radius: 0; /* Remove rounded corners for full width appearance */
+}
+#hero h2 {
+    color: #2c3e50;
+    font-size: 3em;
+}
+#hero p {
+    font-size: 1.2em;
+    max-width: 600px;
+    margin: 15px auto 30px;
+}
+
+/* Packages Section */
+#packages {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+.package-card {
+    flex: 1;
+    min-width: 300px;
+    border: 1px solid #e0e0e0;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.package-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.package-card.featured {
+    background-color: #e6f0ff; /* Light blue background for emphasis */
+    border-color: #007bff;
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.2);
+}
+.package-card h3 {
+    color: #2c3e50;
+    font-size: 1.5em;
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+.package-card ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-bottom: 30px;
+}
+.package-card ul li {
+    padding: 8px 0;
+    border-bottom: 1px dotted #eee;
+}
+.package-card .button-secondary, .package-card .button-primary {
+    width: 80%;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2c3e50;
+    color: white;
+    margin-top: 30px;
+}
+footer a {
+    color: #007bff;
+    text-decoration: none;
+}
+document.addEventListener('DOMContentLoaded', function() {
+    
+    // --- Logic for ORDER PAGE (order.html) ---
+    if (document.getElementById('trailerOrderForm')) {
+        
+        const form = document.getElementById('trailerOrderForm');
+        const paymentSection = document.getElementById('payment-gateway');
+        const mockButton = document.getElementById('mockPaymentButton');
+        const packageSelect = document.getElementById('package');
+
+        // 1. Handle pre-selection from services.html
+        const urlParams = new URLSearchParams(window.location.search);
+        const preSelectedPackage = urlParams.get('package');
+        if (preSelectedPackage) {
+            packageSelect.value = preSelectedPackage;
+        }
+
+        // 2. Handle form submission (Move to Payment Step)
+        form.addEventListener('submit', function(event) {
+            event.preventDefault(); 
+
+            const packageValue = packageSelect.value;
+            let price = 0;
+            let packageName = '';
+
+            // Assign price based on selection
+            if (packageValue === 'standard') {
+                price = 299;
+                packageName = 'Standard Trailer';
+            } else if (packageValue === 'premium') {
+                price = 499;
+                packageName = 'Premium Trailer';
+            } else {
+                alert('Please select a valid package before proceeding.');
+                return;
+            }
+
+            const bookTitle = document.getElementById('bookTitle').value;
+            const email = document.getElementById('email').value;
+
+            // Transition from form to payment view
+            document.getElementById('order-form-container').style.display = 'none';
+            paymentSection.style.display = 'block';
+
+            document.getElementById('payment-amount').innerHTML = 
+                `**Confirming:** You are ordering the **${packageName}** for **${bookTitle}**. Total amount due: **$${price}**.`;
+
+            // *** LIVE INTEGRATION POINT ***
+            // In a live application, this is where you would call your Back-end 
+            // API endpoint (e.g., /api/create-checkout) to securely initiate 
+            // the payment session with Stripe or PayPal, passing the price and order details.
+            // The back-end would handle the transaction and database update.
+            // *******************************
+        });
+
+        // 3. Mock payment completion handler (for demonstration only)
+        mockButton.addEventListener('click', function() {
+            document.getElementById('payment-message').innerHTML = 
+                "✅ **Success!** Your order payment has been completed. Check your email for confirmation.";
+            this.style.display = 'none'; // Hide button after "payment"
+        });
+    }
+
+    // --- Logic for CONTACT PAGE (contact.html) ---
+    if (document.getElementById('contactForm')) {
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            // This alert simulates success. A real contact form requires a back-end 
+            // script (like PHP or Node.js) to send the email.
+            alert('Thank you for your message! We will get back to you shortly. (Note: This is a static demo, real emails are not sent.)');
+            this.reset();
+        });
+    }
+});
